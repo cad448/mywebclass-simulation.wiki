@@ -1,2 +1,3 @@
 Welcome to the mywebclass-simulation wiki!
-[Documentation](documentation/theme_1.md)
+
+[Documentation](https://github.com/cad448/mywebclass-simulation/blob/master/documentation/theme_1.md)
